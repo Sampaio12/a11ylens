@@ -1,0 +1,43 @@
+examples/bad.html — score 2/100 (8 errors, 6 warnings)
+  L1    [ERROR  ] document-title (WCAG 2.4.2) Missing or empty <title>
+  L1    [WARNING] meta-viewport (WCAG 1.4.4) No viewport meta tag found
+  L2    [ERROR  ] html-lang (WCAG 3.1.1) <html> has no lang attribute
+  L6    [WARNING] heading-order (WCAG 1.3.1) Heading jumps from h1 to h3
+  L7    [ERROR  ] img-alt (WCAG 1.1.1) <img> has no alt attribute
+  L8    [WARNING] img-alt-filename (WCAG 1.1.1) Alt text looks like a file name: 'photo123.jpg'
+  L9    [WARNING] link-generic-text (WCAG 2.4.4) Link text 'click here' does not describe the destination
+  L10   [WARNING] empty-link-href (WCAG 2.4.4) Link has an empty or missing href
+  L10   [ERROR  ] link-name (WCAG 2.4.4) Link has no discernible text
+  L11   [ERROR  ] button-name (WCAG 4.1.2) Button has no accessible name
+  L12   [ERROR  ] input-label (WCAG 1.3.1) <input> has no associated label
+  L13   [ERROR  ] duplicate-id (WCAG 4.1.1) id 'dup' is used 2 times
+  L14   [ERROR  ] aria-valid-attr (WCAG 4.1.2) Unknown ARIA attribute 'aria-lable' on <p>
+  L15   [WARNING] target-blank-rel (WCAG 3.2.5) target="_blank" link without rel="noopener"
+examples/good.html — score 100/100 (0 errors, 0 warnings)
+  No issues found.
+TOTAL: 2 file(s), 8 error(s), 6 warning(s)
+html-lang                WCAG 3.1.1  [error] <html> must declare a lang attribute
+document-title           WCAG 2.4.2  [error] Page must have a non-empty <title>
+meta-viewport            WCAG 1.4.4  [warning] Page should declare a responsive viewport meta tag
+viewport-zoom            WCAG 1.4.4  [error] Viewport must not disable user zoom
+img-alt                  WCAG 1.1.1  [error] Every <img> must have an alt attribute
+img-alt-filename         WCAG 1.1.1  [warning] Alt text should not be a file name
+img-alt-redundant        WCAG 1.1.1  [warning] Alt text should not start with 'image of' / 'picture of'
+input-label              WCAG 1.3.1  [error] Every form control must have an associated label
+label-for-exists         WCAG 1.3.1  [error] <label for> must reference an existing element id
+button-name              WCAG 4.1.2  [error] Every <button> must have an accessible name
+link-name                WCAG 2.4.4  [error] Every link must have discernible text
+link-generic-text        WCAG 2.4.4  [warning] Link text should describe its destination
+heading-order            WCAG 1.3.1  [warning] Heading levels must not skip
+single-h1                WCAG 1.3.1  [warning] Page should contain exactly one <h1>
+duplicate-id             WCAG 4.1.1  [error] Element ids must be unique
+aria-valid-attr          WCAG 4.1.2  [error] ARIA attributes must be real ARIA attributes
+aria-hidden-focusable    WCAG 4.1.2  [error] aria-hidden elements must not contain focusable elements
+tabindex-positive        WCAG 2.4.3  [warning] Avoid positive tabindex values
+table-headers            WCAG 1.3.1  [warning] Data tables should use <th> header cells
+empty-heading            WCAG 2.4.6  [warning] Headings must not be empty
+empty-link-href          WCAG 2.4.4  [warning] Links should have a non-empty href
+target-blank-rel         WCAG 3.2.5  [warning] target="_blank" links should use rel="noopener"
+autoplay-media           WCAG 1.4.2  [warning] Media should not autoplay with sound
+html-structure           WCAG 4.1.1  [error] Document must start with <!DOCTYPE html> and contain <head> and <body>
+24 rules
